@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-mario-gold: #E8A000;
+  --color-mario-sky: #5C94FC;
+  --color-mario-green: #00A800;
+  --color-mario-brick: #C87020;
+  --color-mario-red: #E52222;
+  --color-mario-dark-green: #006800;
+
+  --animate-float: float 3s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+}
